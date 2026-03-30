@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mate Carioca – O Sabor do Rio em Foz do Iguaçu</title>
+    <meta name="description"
+        content="O clássico chá mate gelado de praia, agora em Foz do Iguaçu. Batido na hora, com limão e maracujá frescos. Patrimônio cultural carioca.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="Logo/MATE ID-11.svg">
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#" class="nav__logo" aria-label="Mate Carioca – Página inicial">
+                <img src="PNG/MATE ID-11.png" alt="Mate Carioca" width="120" height="120">
+            </a>
+            <ul class="nav__links" role="list">
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="depoimentos.html">Depoimentos</a></li>
+                <li><a href="onde.html">Delivery</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero__backdrop" aria-hidden="true">
+            <img src="Copa.svg" alt="" class="hero__copa">
+        </div>
+
+        <div class="hero__wave" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdfdfb" />
+            </svg>
+        </div>
+
+        <div class="hero__content">
+            <span class="hero__badge">Patrimônio Cultural Carioca</span>
+            <h1>O Clássico Chá Mate Gelado de Praia</h1>
+            <p>O frescor do Rio de Janeiro agora em Foz do Iguaçu.</p>
+            <a href="#produtos" class="btn">Ver Cardápio</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="produtos" class="section products" aria-labelledby="produtos-titulo" data-reveal>
+            <h2 id="produtos-titulo" class="section__title">Nossos Produtos</h2>
+
+            <div class="products__grid">
+                <article class="card" data-reveal data-reveal-delay="0">
+                    <figure class="card__figure">
+                        <img src="Icons/MATE ID-17.svg" alt="Copo de Mate Carioca Limão" width="160" height="160"
+                            loading="lazy">
+                    </figure>
+                    <div class="card__body">
+                        <h3>Mate Carioca Limão</h3>
+                        <p>O tradicional, gelado e batido com limão fresco na hora.</p>
+                        <strong class="card__price">R$&nbsp;8,00</strong>
+                    </div>
+                </article>
+
+                <article class="card" data-reveal data-reveal-delay="100">
+                    <figure class="card__figure">
+                        <img src="Icons/MATE ID-15.svg" alt="Copo de Mate Maracujá" width="160" height="160"
+                            loading="lazy">
+                    </figure>
+                    <div class="card__body">
+                        <h3>Mate Maracujá</h3>
+                        <p>A refrescância do mate com o toque tropical do maracujá.</p>
+                        <strong class="card__price">R$&nbsp;9,00</strong>
+                    </div>
+                </article>
+
+                <article class="card" data-reveal data-reveal-delay="200">
+                    <figure class="card__figure">
+                        <img src="Logo/MATE ID-11.svg" alt="Biscoito Globo" width="120" height="120" loading="lazy">
+                    </figure>
+                    <div class="card__body">
+                        <h3>Biscoito Globo</h3>
+                        <p>O acompanhamento oficial das praias: Doce ou Salgado.</p>
+                        <strong class="card__price">R$&nbsp;7,00</strong>
+                    </div>
+                </article>
+
+                <article class="card card--highlight" data-reveal data-reveal-delay="300">
+                    <span class="card__badge">O Favorito</span>
+                    <figure class="card__figure">
+                        <img src="Logo/MATE ID-12.svg" alt="Combo Carioca – Mate e Biscoito Globo" width="130"
+                            height="130" loading="lazy">
+                    </figure>
+                    <div class="card__body">
+                        <h3>Combo Carioca</h3>
+                        <p>1 Mate (qualquer sabor) + 1 Biscoito Globo individual.</p>
+                        <strong class="card__price">R$&nbsp;13,00</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="historia" class="section section--dark historia" aria-labelledby="historia-titulo" data-reveal>
+            <div class="section__inner">
+                <div class="section__text">
+                    <h2 id="historia-titulo">O Mate é Patrimônio</h2>
+                    <p>Nascido no Rio nos anos 50, o mate gelado com limão se tornou o símbolo das areias cariocas. Em
+                        2012, foi reconhecido como <strong>Patrimônio Cultural e Imaterial</strong> da cidade.</p>
+                    <p>Os galões dos "mateiros" com seus uniformes laranja são ícones de uma cultura que agora trouxemos
+                        para perto de você em Foz.</p>
+                </div>
+
+                <div class="historia__visual" aria-hidden="true">
+                    <div class="historia__pattern"></div>
+                    <img src="MATE ID-09.png" alt="" class="historia__float historia__float--limao" width="100"
+                        loading="lazy">
+                    <img src="MATE ID-10.png" alt="" class="historia__float historia__float--maracuja" width="100"
+                        loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="quem-somos" class="section quem-somos" aria-labelledby="quem-somos-titulo" data-reveal>
+            <div class="section__inner section__inner--reverse">
+                <div class="section__text">
+                    <h2 id="quem-somos-titulo">Somos Mari e Vini</h2>
+                    <p>Nossa paixão pelo mate começou nas férias no Rio. A saudade daquele sabor era tanta que o Vini
+                        decidiu aprender a receita perfeita para matar a saudade.</p>
+                    <p>O que começou como um brinde entre amigos virou febre, e assim o <strong>Mate Carioca</strong>
+                        nasceu para trazer esse clima de praia para o nosso dia a dia.</p>
+                </div>
+
+                <div class="quem-somos__icons" aria-hidden="true">
+                    <img src="Cadeira.svg" alt="" class="quem-somos__icon" width="130" loading="lazy">
+                    <img src="Logo/MATE ID-12.svg" alt="" class="quem-somos__icon quem-somos__icon--main" width="160"
+                        loading="lazy">
+                    <img src="Chinelo.svg" alt="" class="quem-somos__icon" width="130" loading="lazy">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="https://www.instagram.com/matecariocafoz/" target="_blank" rel="noopener noreferrer" class="footer__insta" aria-label="Siga o Mate Carioca no Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+            @matecariocafoz
+        </a>
+        <p>© 2026 Mate Carioca Foz — Feito com 💚 e saudade do Rio.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
